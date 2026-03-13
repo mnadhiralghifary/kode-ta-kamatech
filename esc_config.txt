@@ -1,0 +1,31 @@
+# ESC/THRUSTER PWM CONFIGURATION
+# ================================
+# File ini untuk kalibrasi ESC thruster
+# Ubah nilai sesuai dengan ESC yang digunakan
+#
+# Format: parameter=nilai
+# Nilai dalam mikrodetik (μs)
+#
+# ESC standar biasanya:
+# - MIN: 1000μs (1.0ms) = full reverse
+# - NEUTRAL: 1500μs (1.5ms) = stop
+# - MAX: 2000μs (2.0ms) = full forward
+#
+# BlueRobotics T200 (range kecil):
+# - MIN: 900μs (0.9ms) = full reverse
+# - NEUTRAL: 1050μs (1.05ms) = stop
+# - MAX: 1200μs (1.2ms) = full forward
+#
+# CATATAN: Thruster kiri dan kanan bisa memiliki kalibrasi berbeda
+
+PWM_FREQUENCY=50
+
+# LEFT THRUSTER (Pin 12)
+LEFT_PWM_MIN=1000
+LEFT_PWM_NEUTRAL=1500
+LEFT_PWM_MAX=1500
+
+# RIGHT THRUSTER (Pin 13)
+RIGHT_PWM_MIN=1000
+RIGHT_PWM_NEUTRAL=1500
+RIGHT_PWM_MAX=2000
